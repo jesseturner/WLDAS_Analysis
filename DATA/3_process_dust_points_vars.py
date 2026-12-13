@@ -20,7 +20,7 @@ def main():
     print(f"THIS SHOULD BE 3492: {len(dust_df)}")
 
     #--- moisture data
-    processed_moisture_path = Path("DATA/processed/1_moisture_grid_2026-06-29.nc")
+    processed_moisture_path = Path("DATA/processed/1_moisture_grid_2026-05-15.nc")
     dust_df = add_moisture_to_dust_df(processed_moisture_path, dust_df)
 
     #--- category data
